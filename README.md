@@ -8,42 +8,42 @@ Includes configurations for:
 
 📌 Features
 
-🖥️ SwayWM
+**🖥️ SwayWM**  
 Tiling window manager configured for productivity and style.
 
-🖋️ Terminal & Shell
-Kitty for a modern terminal experience.
+**🖋️ Terminal & Shell**  
+Kitty for a modern terminal experience.  
 Fish shell with Starship prompt for enhanced usability.
 
-🔔 Notifications
+**🔔 Notifications**  
 Custom-styled dunst notifications for smooth alerts.
 
-📊 System Info
+**📊 System Info**  
 fastfetch for quick, beautiful system statistics.
 
-🎵 Media Visualizer
+**🎵 Media Visualizer**  
 cava for terminal-based audio visualizations.
 
-📂 File & Text Utilities
+**📂 File & Text Utilities**  
 bat with syntax highlighting to make coding and reading files prettier.
 
-🏃 Launcher & Menu
+**🏃 Launcher & Menu**  
 rofi configured for apps and window switching efficiently.
 
-📟 Status Bar
+**📟 Status Bar**  
 Custom waybar modules for system info, workspace, and more.
 
-🔒 Screen Lock
+**🔒 Screen Lock**  
 swaylock with stylish themes for security and aesthetics.
 
-🚪 Logout Menu
+**🚪 Logout Menu**  
 wlogout for session management with a clean interface.
 
-📝 Editor
+**📝 Editor**  
 Neovim pre-configured for a productive coding environment.
 
-🔤 Fonts & Icons
+**🔤 Fonts & Icons**  
 Supports Nerd Fonts for enhanced glyphs and icons.
 
-🛠️ Window Management
+**🛠️ Window Management**  
 Full control via Sway configuration for a customized workflow.
