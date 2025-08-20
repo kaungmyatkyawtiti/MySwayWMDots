@@ -1,0 +1,254 @@
+* {
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 9px;
+}
+
+window#waybar {
+    color: #ebdbb2;
+    background-color: rgba(40, 40, 40, 0);
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/*
+window#waybar.empty {
+    background-color: #1D2021;
+}
+
+window#waybar.solo {
+    background-color: #1D2021;
+}
+
+window#waybar.termite {
+    background-color: #3F3F3F;
+}
+window#waybar.chromium {
+    background-color: #000000;
+    border: none;
+}*/
+
+#workspaces button {
+    margin: 0 1px;
+    padding: 0 3px;
+    background-color: #a89984;
+    color: #3c3836;
+    /* Use box-shadow instead of border so the text isn't offset */
+    box-shadow: inset 0 -3px transparent;
+    /* Avoid rounded borders under each workspace name */
+    border: none;
+    border-radius: 0;
+}
+
+/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
+#workspaces button:hover {
+    background: rgba(0, 0, 0, 0.2);
+    background-color: #fbf1c7;
+    color: #3c3836;
+}
+
+#workspaces button.persistent {
+    background-color: #1D2021;
+    color: #fb4934;
+}
+
+#workspaces button.persistent:hover {
+    background: rgba(0, 0, 0, 0.2);
+    background-color: #fbf1c7; 
+    color: #3c3836;
+}
+
+#workspaces button.focused {
+    background-color: #fbf1c7;
+    color: #3c3836;
+}
+
+#workspaces button.urgent {
+    background-color: #cc241d;
+    color: #ebdbb2;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#language,
+#backlight,
+#network,
+#pulseaudio,
+#tray,
+#idle_inhibitor,
+#custom-power,
+#custom-weather {
+    padding: 0 10px;
+    background-color: #1D2021;
+    color: #ebdbb2;
+}
+
+#window {
+    margin: 0 4px;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left > widget:first-child > #workspaces {
+    margin-left: 0;
+}
+
+/* If workspaces is the rightmost module, omit right margin */
+.modules-right > widget:last-child > #workspaces {
+    margin-right: 0;
+}
+
+#clock {
+    color: #d3869b;
+}
+
+#battery {
+    color: #d3869b;
+}
+
+#battery.charging, #battery.plugged {
+    color: #b8bb26;
+}
+
+#battery.good:not(.charging) {
+    color: #d79921;
+}
+
+#battery.warning:not(.charging) {
+    color: #d65d0e;
+}
+
+#battery.full {
+    color: #689d6a;
+}
+
+#battery.plugged:not(.charging) {
+    color: #458588;
+}
+
+@keyframes blink {
+    to {
+        background-color: #fbf1c7;
+        color: #fb4934;
+    }
+}
+
+#battery.critical:not(.charging) {
+    background-color: #1D2021;
+    color: #cc241d;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+label:focus {
+    background-color: #000000;
+}
+
+#backlight {
+    color: #8ec07c;
+}
+
+#memory {
+    color: #fabd2f;
+}
+
+#cpu {
+}
+
+#language {
+    color: #fabd2f;
+    min-width: 35px;
+}
+
+#disk {
+    color: #fabd2f;
+}
+
+#custom-power {
+    color: #d65d0e;
+    padding: 0 17px 0 12px;
+    font-size: 13px;
+}
+
+#custom-weather {
+    color: #8ec07c;
+}
+
+#pulseaudio {
+    color: #8ec07c;
+}
+
+#pulseaudio.muted {
+    color: #fb4934;
+}
+
+#network {
+    color: #458588;
+}
+
+#network.disconnected {
+    color: #fb4934;
+}
+
+#idle_inhibitor {
+    color: #a89984;
+}
+
+#idle_inhibitor.activated {
+    background-color: #fbf1c7;
+    color: #3c3836;
+}
+
+/*
+#custom-media {
+    background-color: #66cc99;
+    color: #2a5c45;
+    min-width: 100px;
+}
+
+#custom-media.custom-spotify {
+    background-color: #66cc99;
+}
+
+#custom-media.custom-vlc {
+    background-color: #ffa000;
+}
+
+
+#power-profiles-daemon {
+    padding: 0 10px 0 12px;
+}
+
+#power-profiles-daemon.performance {
+    color: #fb4934;
+}
+
+#power-profiles-daemon.balanced {
+    color: #458588;
+}
+
+#power-profiles-daemon.power-saver {
+    color: #689d6a;
+}
+*/ 
+
+#tray {
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #fbf1c7;
+    color: #3c3836;
+}

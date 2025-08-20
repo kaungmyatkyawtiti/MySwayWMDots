@@ -1,0 +1,15 @@
+
+@theme "/usr/share/rofi/themes/gruvbox-dark.rasi"
+
+configuration {
+    show-icons:      true;
+    icon-theme:      "Papirus-Dark";
+    display-drun:    "";
+    disable-history: false;
+    font: "JetBrainsMono Nerd Font 11";
+}
+
+#window {
+    border-radius:    8;
+    border-color:   #d65d0e;
+}

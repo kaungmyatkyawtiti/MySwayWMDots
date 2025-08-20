@@ -1,0 +1,200 @@
+{
+    "sway/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "warp-on-scroll": false,
+        "on-click": "activate",
+        "format": "[{name}] {icon}",
+        "persistent-workspaces": {
+              "1": [],
+              "2": [],
+              "3": [],
+              "4": [],
+              "5": [],
+              "6": [],
+              "7": [],
+              "8": []
+        },
+        "format-icons": {
+              "1": "🐹",
+              "2": "🐼",
+              "3": "🐷",
+              "4": "🐮",
+              "5": "🐸",
+              "6": "🦊",
+              "7": "🐨",
+              "8": "🐶",
+              "urgent": "❔",
+              "focused": "🎯",
+              "default": "💭"
+        }
+    },
+
+    "disk": {
+      "interval": 30,
+      "format": "📦 {percentage_used}%",
+      "tooltip-format": "{specific_free:0.2f} GB out of {specific_total:0.2f} GB available. Alternatively {free} out of {total} available",
+      "unit": "GB"
+      // 0.25 GB out of 2000.00 GB available. Alternatively 241.3MiB out of 1.9TiB available.
+    },
+
+    "sway/language": {
+        "format": "📝 {}",
+	      "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
+    },
+
+    "idle_inhibitor": {
+        "format": "{icon} ",
+        "format-icons": {
+            "activated": "",
+            "deactivated": ""
+        }
+    },
+
+    "tray": {
+        // "icon-size": 21,
+        "spacing": 6
+    },
+
+    "clock": {
+        "format": "⏰ {:%I:%M %p}",
+        "format-alt": "📆 {:%A, %B %d, %Y}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+                    "mode"          : "year",
+                    "mode-mon-col"  : 3,
+                    "weeks-pos"     : "right",
+                    "on-scroll"     : 1,
+                    "format": {
+                              "months":     "<span color='#ffead3'><b>{}</b></span>",
+                              "days":       "<span color='#ecc6d9'><b>{}</b></span>",
+                              "weeks":      "<span color='#99ffdd'><b>W{}</b></span>",
+                              "weekdays":   "<span color='#ffcc66'><b>{}</b></span>",
+                              "today":      "<span color='#ff6699'><b><u>{}</u></b></span>"
+                              }
+                    },
+        "actions":  {
+                    "on-click-right": "mode",
+                    "on-scroll-up": "tz_up",
+                    "on-scroll-down": "tz_down",
+                    "on-scroll-up": "shift_up",
+                    "on-scroll-down": "shift_down"
+                    }
+    },
+   
+    "cpu": {
+        "interval": 1,
+        "format": "❤️‍🔥 {icon0}{icon1}{icon2}{icon3}{icon4}{icon5}{icon6}{icon7}",
+        "format-icons": [
+            "<span color='#d65d0e'>▁</span>", 
+            "<span color='#d65d0e'>▂</span>", 
+            "<span color='#d65d0e'>▃</span>", 
+            "<span color='#d65d0e'>▄</span>", 
+            "<span color='#d65d0e'>▅</span>", 
+            "<span color='#d65d0e'>▆</span>", 
+            "<span color='#d65d0e'>▇</span>",
+            "<span color='#d65d0e'>█</span>"  
+        ]
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": "🧠 {}%",
+        "tooltip-format": "{used:0.1f}G is used & {avail:0.1f}G is available"
+    },
+
+    "backlight": {
+        // "device": "acpi_video1",
+        "format": "{icon} {percent}%",
+        //"format-icons": ["🌑", "🌘", "🌗", "🌖", "🌕"]
+        "format-icons": ["🌚", "🔅", "🔆", "🌞"]
+    },
+
+    "battery": {
+        //"bat": "BAT1",  
+	      "interval": 2,
+        "states": {
+            "good": 60,
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}%",
+      	"format-full": "  {capacity}%",
+	      "format-charging": "☇ {capacity}%",
+	      "format-plugged": " {capacity}%",
+	      "format-icons": [" ", " ", " ", " ", " "]
+    },
+
+     //"battery#bat2": {
+     //   "bat": "BAT2"
+     //},
+
+//    "power-profiles-daemon": {
+//        "format": "{icon} ",
+//        "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+//        "tooltip": true,
+//        "format-icons": {
+//            "default": "",
+//            "performance": "",
+//            "balanced": "",
+//            "power-saver": ""
+//        }
+//    },
+
+    //"network": {
+        // "interface": "wlp2*", // (Optional) To force the use of this interface
+        //"format-wifi": "connected  ",
+        //"format-ethernet": "{ipaddr}/{cidr} ",
+        //"tooltip-format": "{ifname} via {gwaddr} ",
+        //"format-linked": "{ifname} (No IP) ",
+        //"format-disconnected": "Disconnected ⚠",
+        //"format-alt": "{ifname}: {ipaddr}/{cidr}"
+    //},
+    
+    "network": {
+        //"interface": "wlp2s0",
+        "format": "{ifname}",
+        "format-wifi": " ",
+        // "format-ethernet": "󰊗  {ipaddr}/{cidr}",
+        "format-ethernet": "󰊗 ", 
+        "format-disconnected": "😭 disconnected", //An empty format will hide the module.
+        "tooltip-format": "󰊗  {ifname} via {gwaddr}",
+        "tooltip-format-wifi": "  {essid} ({signalStrength}%)",
+        "tooltip-format-ethernet": "  {ifname}",
+        "tooltip-format-disconnected": "⚠ Disconnected",
+    },
+
+    "pulseaudio": {
+        // "scroll-step": 1, // %, can be a float
+        "format": "{icon} {volume}%",
+        "format-bluetooth": "{icon} {volume}%",
+        "format-bluetooth-muted": "󰋐 muted",
+        "format-muted": "🔇 muted",
+        "format-source": " {volume}%",
+        "format-source-muted": "  muted",
+        "format-icons": {
+            "headphone": "",
+            "hands-free": "",
+            "headset": "󰋎",
+            "phone": "",
+            "portable": "",
+            "car": "",
+              "default": ["🔈", "🔉", "🔊"]
+        }
+    },
+
+    "custom/power": {
+    	  "format": "⏻",
+    	  "tooltip": false,
+        "on-click": "pgrep -x wlogout || wlogout"
+    },
+
+    "custom/weather": {
+	      "format": "{}",
+    	  "tooltip": true,
+    	  "interval": 3600,
+    	  "exec": "~/.config/waybar/scripts/waybar-wttr.py",
+    	  "return-type": "json"
+    }
+
+}
